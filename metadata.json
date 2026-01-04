@@ -1,0 +1,5 @@
+{
+  "name": "AeroSim 3D: Wind Turbine Optimizer",
+  "description": "A professional 3D wind turbine simulation built with Three.js and Gemini, featuring real-time rotor speed control and AI-driven efficiency analysis.",
+  "requestFramePermissions": []
+}
